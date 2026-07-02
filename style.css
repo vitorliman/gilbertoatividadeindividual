@@ -1,0 +1,48 @@
+.ava{
+    display: flex;
+    width: 100px;
+    border-image: auto;
+    border-radius: 100px;
+    align-items: center;
+    justify-content: center;
+}
+
+
+
+
+
+
+
+.cc{
+    display: flex;
+    text-align: center;
+    
+    
+}
+
+.gg{
+    display: flex;
+    background-color: #D9D9D9;
+    flex-direction: column; 
+    font-size: inter ;
+    width: 70%;
+    
+    align-items: center;
+    padding:40px;
+ 
+}
+.rr{
+    display: flex;
+    
+    background-color: white;
+    height: 60px;
+    width: 300px;
+    justify-content: center;
+    margin: 5px;
+
+    
+    border-radius: 8%;
+
+
+}
+
